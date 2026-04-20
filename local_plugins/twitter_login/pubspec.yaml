@@ -1,0 +1,25 @@
+name: twitter_login
+description: Flutter Twitter Login Plugin. Login with Twitter and get user's Access Token and Secret Token for use with the Twitter API.
+version: 4.4.2
+homepage: https://github.com/0maru/twitter_login
+
+environment:
+  sdk: ">=2.12.0 <4.0.0"
+  flutter: ">=1.17.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: com.maru.twitter_login
+        pluginClass: TwitterLoginPlugin
+      ios:
+        pluginClass: TwitterLoginPlugin
